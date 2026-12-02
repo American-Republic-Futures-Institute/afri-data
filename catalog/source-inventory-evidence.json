@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.0.0",
   "sourceLibraryRef": "data/source-library",
-  "sourceLibraryCommit": "465202abb79f21b5d518bab07708aa46ca14e4d4",
-  "checkedAt": "2026-10-22T21:20:07Z",
+  "sourceLibraryCommit": "f4d2a86868fd0a51ee5502a8a18256ae9b136e8a",
+  "checkedAt": "2026-12-01T00:01:11Z",
   "totals": {
     "attempted": 240,
-    "changedMirroredAtThisRefresh": 1,
-    "failed": 0,
+    "changedMirroredAtThisRefresh": 11,
+    "failed": 2,
     "mirrored": 240,
-    "newlyMirroredAtThisRefresh": 2,
+    "newlyMirroredAtThisRefresh": 0,
     "registered": 240,
     "registeredNotAcquired": 0,
-    "retainedAfterFailure": 0,
-    "sourcePartitions": 1751,
-    "sourceRecords": 679134,
-    "succeeded": 240
+    "retainedAfterFailure": 2,
+    "sourcePartitions": 1752,
+    "sourceRecords": 680701,
+    "succeeded": 238
   },
   "mirroredSourceIds": [
     "bea-state-gdp-nominal",
@@ -259,8 +259,8 @@
     "usgs-comcat-m6-2026"
   ],
   "custodyMeaning": "Listed sources are mirrored source-native repository projections. This inventory does not assert exact full upstream original bytes are present for every source.",
-  "sourceIndexBlobSha": "05cbb682f512239c42c02386d282557fa6f01cf5",
-  "acquisitionLedgerBlobSha": "26977eded410ea55e2149aa00ed8834248869100",
-  "sourceIndexSha256": "febb4f0562f6de1c2c9086b6fec1ae1a0e7a52dfdfe00774e90ad72cd148888b",
-  "acquisitionLedgerSha256": "44e2d465b8d6844053f5017b144b5240cdcfabc42ce2859db32ee0ba3ea0ee49"
+  "sourceIndexBlobSha": "f9191ccdc1f859c4736b1b50e2ea6280665c9377",
+  "acquisitionLedgerBlobSha": "b26de1e9b2d878d159fa375e843906c04a2c41a6",
+  "sourceIndexSha256": "0bfc445c53cd4e0a2d558dbdf608a7b836a2e698ae055be1d404a5397dc00b39",
+  "acquisitionLedgerSha256": "e5a0c4bc1aebb06fa009b4f213a58c440c4e8462dd2cdcf6caa33cb1c4535fa1"
 }
